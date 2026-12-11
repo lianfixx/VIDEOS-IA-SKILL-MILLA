@@ -62,6 +62,8 @@ Lo que más enseña son las métricas de los videos del propio Emi: cuando pase 
 
 La corre una tarea programada de Emi en Claude Code llamada **«Radar semanal de tendencias de video»** (domingos 21:23, hora de México; abre un pull request con el informe). Para verla, pausarla o cambiarle la hora: pedirle a Claude Code «lista mis tareas programadas» o entrar a claude.ai/code → tareas programadas. Primera corrida prevista: 15/11/2026; hasta que corra, no está comprobada.
 
+Desde diciembre de 2026 el trabajo lo hace primero el workflow **«Radar por API»** (`.github/workflows/radar-api.yml` → `cerebro/radar_api.py`, con la API de Claude y la misma salida) y la tarea programada queda de relevo: solo trabaja si la API no terminó en `ok`. Cómo se reparten y qué estado lee la tarea: `docs/relevo-api.md`.
+
 El radar escribe además los datos completos en `private/tendencias/` (fuera del repositorio). `espacios/<espacio>/radar.json` lo cambia Emi, o quien él indique.
 
 ## Para otra IA que llega aquí
